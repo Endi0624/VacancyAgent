@@ -1,0 +1,62 @@
+{
+  "url": "https://jobs.smartrecruiters.com/SevenSenders/744000165290759",
+  "title": "Data Engineer (f/m/x)",
+  "company": "Seven Senders",
+  "location": "Berlin, de",
+  "description": "companyDescription:  At Seven Senders, we connect people and markets, making international shipping simple.  We are Europe’s leading platform for cross-border parcel delivery, supporting e-commerce companies in scaling internationally and reaching millions of consumers across borders. By combining cutting-edge technology with strong local carrier networks, we ensure parcels move efficiently from warehouse to doorstep — whether speed or cost efficiency is the priority.  Founded in Berlin in 2015, Seven Senders has grown into a team of 200+ logistics and tech experts. Today, we proudly work with clients such as Flaconi, Shop Apotheke, and Tamaris, shaping the future of European delivery together. \njobDescription:  Our Data Engineering team is part of Business Intelligence and makes sure reliable data flows from our source systems into Snowflake and on to Looker, where our BI Analysts and our customers work with it. We are looking for a Data Engineer to work alongside our Data Engineering Team Lead and share ownership of our pipelines and data infrastructure. The ideal person is a curious problem solver who likes to see the whole picture, brings their own ideas and wants to grow into areas such as machine learning and AI.   Your main responsibilities:    Build, run and monitor our data pipelines, with real-time data streaming through Kafka and batch pipelines orchestrated in Apache Airflow, so data reliably reaches Snowflake and Looker.  Investigate data issues with SQL, trace them back to the source systems and resolve them together with our BI Analysts.  Maintain and improve our data infrastructure, including Airflow on Kubernetes, from upgrades and clean-ups to follow-ups on security audits.  Handle requests from our stakeholders and add new features to our data platform, weighing cost and efficiency along the way.  Bring your own ideas to improve our systems and take ownership of projects, including machine learning and AI automation work for other teams.  \nqualifications:   This is what you need to succeed:    You have at least 3 years of hands-on experience as a Data Engineer, building and maintaining data pipelines in a professional setting.  You write strong SQL and Python; experience with query tuning and database performance is a plus.  You have worked with Apache Airflow, a data warehouse such as Snowflake, Redshift or Databricks, and a cloud platform such as AWS (preferred), GCP or Azure; experience with dbt, Kubernetes or Kafka is a plus.  You have practical experience building automations with AI, and experience with machine learning or data modeling is a plus.  You are a strong problem solver who takes ownership, learns quickly and communicates clearly in English at C1 level or above.  \nadditionalInformation:   What we offer:    Flexible & Hybrid Work:  Our office is at Alexanderplatz; we have a hybrid working model with flexible remote-office set-up and working hours. And if you wish, you can work from almost anywhere for up to 2 months per year.   Benefits:  We offer company lunches twice per month, a corporate benefits platform, and German language courses.   Mission Zero:  Climate-neutral and long-term impact. With our green initiatives, we are reaching climate neutrality for ourselves, and hopefully, we're inspiring the entire logistics sector to join us to create a sustainable future.   Vibrant Culture & Community:   We embody collaboration, open doors, and no-fuss results focus, and we are successful with our data-driven and efficient working approach. We like to celebrate and come together, and we strive for a workplace buzzing with energy and camaraderie, highlighted by regular team events, and company-wide celebrations.   Inclusive Environment:  We value diversity and welcome all applicants regardless of ethnicity, religion, national origin, sexual orientation, gender identity, age, or disability.  If you meet the above qualifications and are excited about the opportunity to join our team, we encourage you to submit your application today. Please scroll down to submit your English CV.  \nWe look forward to hearing from you! \nvideos: ",
+  "office": "Alexanderplatz, Berlin",
+  "source_note": "Live SmartRecruiters public API",
+  "seniority": "Mid-level / experienced individual contributor (inferred)",
+  "minimum_years": 3,
+  "required": [
+    "3+ years professional data engineering and pipeline development",
+    "SQL",
+    "Python",
+    "Apache Airflow",
+    "One warehouse: Snowflake, Redshift or Databricks",
+    "One cloud: AWS, GCP or Azure",
+    "Practical AI automation",
+    "English C1 or above",
+    "Problem solving, ownership and clear communication"
+  ],
+  "desirable": [
+    "Query tuning",
+    "Database performance",
+    "dbt",
+    "Kubernetes",
+    "Kafka",
+    "Machine learning",
+    "Data modeling",
+    "AWS (preferred cloud)"
+  ],
+  "skill_groups": [
+    [
+      "SQL"
+    ],
+    [
+      "Python"
+    ],
+    [
+      "Apache Airflow"
+    ],
+    [
+      "Data pipelines"
+    ],
+    [
+      "Snowflake",
+      "Redshift",
+      "Databricks"
+    ],
+    [
+      "AWS",
+      "GCP",
+      "Azure"
+    ],
+    [
+      "AI automation"
+    ]
+  ],
+  "english_c1": true,
+  "work_model": "Full-time, hybrid",
+  "engine": "Local rule-based NLP + TF-IDF matching (no LLM response)"
+}

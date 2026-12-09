@@ -1,0 +1,17 @@
+We're hiring: Data Engineer (f/m/x) | Berlin, de
+
+An established technology team is looking for an experienced data engineer to build reliable pipelines and improve data infrastructure.
+
+What you bring:
+• 3+ years professional data engineering and pipeline development
+• SQL
+• Python
+• Apache Airflow
+• One warehouse: Snowflake, Redshift or Databricks
+• One cloud: AWS, GCP or Azure
+• Practical AI automation
+• English C1 or above
+
+Work model: Full-time, hybrid. Interested? Send me a message with your CV to discuss the opportunity.
+
+#Hiring #DataEngineering #Berlin #Python #SQL

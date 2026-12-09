@@ -1,0 +1,7 @@
+﻿name,surname,LinkedIn URL,job title,company,work email,country,city,skills,languages
+Jonas,Falk,https://linkedin.example.invalid/in/demo-002,Data Platform Engineer,Demo Employer 02,,Germany,Berlin,SQL;Python;Apache Airflow;Data pipelines;AI automation;Redshift;AWS;Kubernetes;query tuning,English C1;German C2
+Noah,Berg,https://linkedin.example.invalid/in/demo-004,Analytics Engineer,Demo Employer 04,,Germany,Berlin,SQL;Python;Apache Airflow;Data pipelines;AI automation;Databricks;Azure;dbt;data modeling,English C2;German C1
+Amelie,Stein,https://linkedin.example.invalid/in/demo-007,Data Engineer,Demo Employer 07,,Germany,Munich,SQL;Python;Apache Airflow;Data pipelines;AI automation;Databricks;Azure;machine learning;data modeling,English C2;German C1
+Sara,Meier,https://linkedin.example.invalid/in/demo-011,Data Engineer,Demo Employer 11,,Switzerland,Geneva,SQL;Python;Apache Airflow;Data pipelines;AI automation;Databricks;Azure;machine learning,English C1;French C2
+Nina,Graf,https://linkedin.example.invalid/in/demo-009,Data Platform Engineer,Demo Employer 09,,Switzerland,Zurich,SQL;Python;Apache Airflow;Data pipelines;AI automation;Snowflake;AWS;Kubernetes;Kafka,English C1;German C2
+Clara,Fischer,https://linkedin.example.invalid/in/demo-016,Data Integration Engineer,Demo Employer 16,,Germany,Leipzig,SQL;Python;Apache Airflow;Data pipelines;AI automation;Databricks;GCP;data modeling,English C1;German C1

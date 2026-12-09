@@ -1,0 +1,10 @@
+{
+ "url":"https://jobs.smartrecruiters.com/SevenSenders/744000165290759",
+ "retrieved":"2026-12-09",
+ "company":"Seven Senders",
+ "title":"Data Engineer (f/m/x)",
+ "location":"Berlin, Germany",
+ "office":"Alexanderplatz, Berlin",
+ "description":"Full-time hybrid data engineering role in logistics. Maintain reliable streaming and batch pipelines, investigate data issues, operate data infrastructure and support AI automation. Required: 3+ years professional data engineering and pipeline development; SQL; Python; Apache Airflow; one warehouse (Snowflake, Redshift or Databricks); one cloud platform (AWS, GCP or Azure); practical AI automation; English C1 or above; problem solving, ownership and communication. Desirable: query tuning, database performance, dbt, Kubernetes, Kafka, machine learning, data modeling. AWS is preferred. Hybrid work at Alexanderplatz, Berlin.",
+ "source_note":"Paraphrased public advert snapshot, not a live availability guarantee."
+}

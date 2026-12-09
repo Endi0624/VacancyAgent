@@ -1,0 +1,7 @@
+Data Platform Engineer
+Analytics Engineer
+ETL Engineer
+Cloud Data Engineer
+Data Pipeline Engineer
+Data Integration Engineer
+ETL Developer

@@ -1,0 +1,80 @@
+{
+  "status": "completed",
+  "message": "New role: https://jobs.smartrecruiters.com/SevenSenders/744000165290759",
+  "steps": [
+    {
+      "step": 1,
+      "task": "Read and extract vacancy",
+      "status": "completed",
+      "detail": "Data Engineer (f/m/x) · Berlin, de · Mid-level / experienced individual contributor (inferred) · Local rule-based NLP + TF-IDF matching (no LLM response)",
+      "seconds": 0.513,
+      "timestamp": "2026-12-09T13:57:03.315317+00:00"
+    },
+    {
+      "step": 2,
+      "task": "Search within 40-minute commute",
+      "status": "completed",
+      "detail": "4 matches within 40 minutes (simulated commute values, not live routing).",
+      "seconds": 0.001,
+      "timestamp": "2026-12-09T13:57:03.336293+00:00"
+    },
+    {
+      "step": 3,
+      "task": "Search Germany and Switzerland",
+      "status": "completed",
+      "detail": "8 additional matches across Germany and Switzerland; duplicates removed.",
+      "seconds": 0.002,
+      "timestamp": "2026-12-09T13:57:03.338150+00:00"
+    },
+    {
+      "step": 4,
+      "task": "Discover alternative job titles",
+      "status": "completed",
+      "detail": "7 alternative titles identified.",
+      "seconds": 0.003,
+      "timestamp": "2026-12-09T13:57:03.340825+00:00"
+    },
+    {
+      "step": 5,
+      "task": "Research previous employers",
+      "status": "completed",
+      "detail": "3 sourced employer leads; evidence limitations recorded.",
+      "seconds": 0.025,
+      "timestamp": "2026-12-09T13:57:03.366038+00:00"
+    },
+    {
+      "step": 6,
+      "task": "Create both candidate CSV files",
+      "status": "completed",
+      "detail": "6 with sample email; 6 without.",
+      "seconds": 0.011,
+      "timestamp": "2026-12-09T13:57:03.377037+00:00"
+    },
+    {
+      "step": 7,
+      "task": "Separate required and desirable skills",
+      "status": "completed",
+      "detail": "9 required and 8 desirable criteria.",
+      "seconds": 0.001,
+      "timestamp": "2026-12-09T13:57:03.378578+00:00"
+    },
+    {
+      "step": 8,
+      "task": "Draft anonymous LinkedIn post and banner prompt",
+      "status": "completed",
+      "detail": "Anonymous post and banner prompt created; nothing published.",
+      "seconds": 0.002,
+      "timestamp": "2026-12-09T13:57:03.380678+00:00"
+    }
+  ],
+  "elapsed_seconds": 0.58,
+  "engine": "Local rule-based NLP + TF-IDF matching (no LLM response)",
+  "local_matches": 4,
+  "regional_matches": 8,
+  "sample_data": true,
+  "notes": [
+    "Candidate records, links, emails and commute times are fictional demonstration data.",
+    "Previous employers use a limited public evidence snapshot; not live verification.",
+    "No outreach, publishing or actual hiring decision performed."
+  ]
+}

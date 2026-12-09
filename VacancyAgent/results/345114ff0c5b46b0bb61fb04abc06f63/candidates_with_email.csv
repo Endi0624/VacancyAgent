@@ -1,0 +1,7 @@
+﻿name,surname,LinkedIn URL,job title,company,work email,country,city,skills,languages
+Lena,Voss,https://linkedin.example.invalid/in/demo-001,Data Engineer,Demo Employer 01,candidate001@example.invalid,Germany,Berlin,SQL;Python;Apache Airflow;Data pipelines;AI automation;Snowflake;AWS;Kafka;dbt,English C1;German C2
+Mila,Winter,https://linkedin.example.invalid/in/demo-003,ETL Engineer,Demo Employer 03,candidate003@example.invalid,Germany,Potsdam,SQL;Python;Apache Airflow;Data pipelines;AI automation;Snowflake;GCP;dbt;data modeling,English C1;German C1
+Elias,Brand,https://linkedin.example.invalid/in/demo-008,Cloud Data Engineer,Demo Employer 08,candidate008@example.invalid,Germany,Frankfurt,SQL;Python;Apache Airflow;Data pipelines;AI automation;Snowflake;GCP;dbt;query tuning,English C1;German C2
+Leon,Weiss,https://linkedin.example.invalid/in/demo-006,Data Pipeline Engineer,Demo Employer 06,candidate006@example.invalid,Germany,Hamburg,SQL;Python;Apache Airflow;Data pipelines;AI automation;Redshift;AWS;Kafka;Kubernetes,English C1;German C2
+Sofia,Kern,https://linkedin.example.invalid/in/demo-005,Data Engineer,Demo Employer 05,candidate005@example.invalid,Germany,Oranienburg,SQL;Python;Apache Airflow;Data pipelines;AI automation;Snowflake;AWS;Kafka,English C1;German C2
+Luca,Frey,https://linkedin.example.invalid/in/demo-010,ETL Developer,Demo Employer 10,candidate010@example.invalid,Switzerland,Basel,SQL;Python;Apache Airflow;Data pipelines;AI automation;Redshift;AWS;query tuning,English C1;German C1

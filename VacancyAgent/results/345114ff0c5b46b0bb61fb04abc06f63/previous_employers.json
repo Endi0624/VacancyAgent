@@ -1,0 +1,23 @@
+[
+  {
+    "company": "Seven Senders",
+    "previous_employer": "Wayfair",
+    "evidence": "Public third-party profile lists a software developer at Seven Senders since 2021 with earlier Wayfair employment.",
+    "status": "Listed as current by third-party profile; independently unverified",
+    "source": "https://theorg.com/org/seven-senders/person/tom-bonynge"
+  },
+  {
+    "company": "Seven Senders",
+    "previous_employer": "Aroundhome",
+    "evidence": "January 2022 trade press reported a CTO hire from Aroundhome in October 2021.",
+    "status": "Historical hire; current employment unverified",
+    "source": "https://www.cio.de/article/3698062/seven-senders-schnappt-sich-steffen-heilmann.html"
+  },
+  {
+    "company": "Seven Senders",
+    "previous_employer": "Babbel",
+    "evidence": "2018 press release described a CTO hire with earlier Babbel CTO experience.",
+    "status": "Historical hire; current employment unverified",
+    "source": "https://www.firmenpresse.de/pressrelease581573/boris-diebold-joins-seven-senders-gmbh-as-cto.html"
+  }
+]
