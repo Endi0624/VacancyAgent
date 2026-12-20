@@ -1,0 +1,36 @@
+test_csv_formula (test_agent.TestAgent.test_csv_formula) ... ok
+test_history_does_not_invent (test_agent.TestAgent.test_history_does_not_invent) ... ok
+test_invalid_and_private_urls (test_agent.TestAgent.test_invalid_and_private_urls) ... ok
+test_llm_validated (test_agent.TestAgent.test_llm_validated) ... ok
+test_multiple_unrelated_jobs (test_agent.TestAgent.test_multiple_unrelated_jobs) ... ok
+test_title_only_resolves_real_feed_shape (test_agent.TestAgent.test_title_only_resolves_real_feed_shape) ... ok
+test_dual_sourcing (test_public.TestPublic.test_dual_sourcing) ... ok
+test_free_guard (test_public.TestPublic.test_free_guard) ... ok
+test_history_grounding (test_public.TestPublic.test_history_grounding) ... ok
+test_no_key (test_public.TestPublic.test_no_key) ... ok
+test_public_url_validation (test_public.TestPublic.test_public_url_validation) ... ok
+test_http_end_to_end (test_server.TestServer.test_http_end_to_end) ... 127.0.0.1 - - [20/Dec/2026 11:49:32] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 11:49:32] "GET /health HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 11:49:32] "POST /api/run HTTP/1.1" 202 -
+127.0.0.1 - - [20/Dec/2026 11:49:32] "GET /api/run/89ae0df384034e53846a05b1672e6f22 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 11:49:32] "GET /api/run/89ae0df384034e53846a05b1672e6f22 HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 11:49:32] "GET /preview/89ae0df384034e53846a05b1672e6f22/skills_list.txt HTTP/1.1" 200 -
+127.0.0.1 - - [20/Dec/2026 11:49:32] "GET /download/89ae0df384034e53846a05b1672e6f22/all_results.zip HTTP/1.1" 200 -
+ok
+test_history_skips_unrelated_results (test_speed.TestSpeed.test_history_skips_unrelated_results) ... ok
+test_llm_does_not_retry_timeout (test_speed.TestSpeed.test_llm_does_not_retry_timeout) ... ok
+test_regional_queries_parallel (test_speed.TestSpeed.test_regional_queries_parallel) ... ok
+test_title_lookup_does_not_wait_for_slow_first_result (test_speed.TestSpeed.test_title_lookup_does_not_wait_for_slow_first_result) ... ok
+test_wall_clock_timeout (test_speed.TestSpeed.test_wall_clock_timeout) ... ok
+test_direct_url_not_replaced (test_title_resolution.Titles.test_direct_url_not_replaced) ... ok
+test_doctor_end_to_end (test_title_resolution.Titles.test_doctor_end_to_end) ... ok
+test_doctor_translation (test_title_resolution.Titles.test_doctor_translation) ... ok
+test_listing_rejected (test_title_resolution.Titles.test_listing_rejected) ... ok
+test_private_not_forwarded (test_title_resolution.Titles.test_private_not_forwarded) ... ok
+test_title_search_uses_german_ad (test_title_resolution.Titles.test_title_search_uses_german_ad) ... ok
+test_wrong_model_title_rejected (test_title_resolution.Titles.test_wrong_model_title_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 24 tests in 0.867s
+
+OK
